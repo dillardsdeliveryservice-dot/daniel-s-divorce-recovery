@@ -1,25 +1,7 @@
- "use client"; 
-import { useState} from 'react';
 const AMAZON_URL =
   "https://www.amazon.com/dp/B0H269CSG5?ref_=cm_sw_r_ffobk_cp_ud_dp_3TQMVXS8WRIADV38INJY&bestFormat=true";
 
 export default function Home() {
-  const [email, setEmail] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-
-  function handleSignup(e: React.FormEvent) {
-    e.preventDefault();
-
-    if (!email) return;
-
-    // Replace this later with your email service:
-    // ConvertKit, Mailchimp, Brevo, etc.
-    console.log("New subscriber:", email);
-
-    setSubmitted(true);
-    setEmail("");
-  }
-
   return (
     <main className="min-h-screen bg-white text-gray-900">
 
@@ -28,13 +10,13 @@ export default function Home() {
         <div className="mx-auto max-w-5xl text-center">
 
           <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-gray-300">
-            Daniel's Divorce Recovery
+            Daniel&apos;s Divorce Recovery
           </p>
 
           <h1 className="text-4xl font-bold leading-tight md:text-6xl">
             Divorce Changed Everything.
             <br />
-            It Doesn't Have to Define What Comes Next.
+            It Doesn&apos;t Have to Define What Comes Next.
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-gray-300">
@@ -50,7 +32,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="inline-block rounded-xl bg-white px-8 py-4 text-lg font-bold text-gray-950 shadow-lg transition hover:scale-105"
             >
-              Get Daniel's Divorce Recovery on Amazon →
+              Get Daniel&apos;s Divorce Recovery on Amazon →
             </a>
           </div>
 
@@ -65,7 +47,7 @@ export default function Home() {
         <div className="mx-auto max-w-4xl">
 
           <h2 className="text-center text-3xl font-bold md:text-4xl">
-            You're Not the Only Dad Starting Over.
+            You&apos;re Not the Only Dad Starting Over.
           </h2>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -95,7 +77,7 @@ export default function Home() {
                 Ready to Rebuild?
               </h3>
               <p className="mt-3 text-gray-600">
-                Your divorce may be part of your story, but it doesn't have to
+                Your divorce may be part of your story, but it doesn&apos;t have to
                 be the end of it.
               </p>
             </div>
@@ -115,7 +97,7 @@ export default function Home() {
 
                 <div>
                   <p className="text-sm uppercase tracking-widest">
-                    Daniel's
+                    Daniel&apos;s
                   </p>
 
                   <h2 className="mt-4 text-4xl font-bold">
@@ -143,11 +125,11 @@ export default function Home() {
               </p>
 
               <h2 className="mt-3 text-4xl font-bold">
-                Daniel's Divorce Recovery
+                Daniel&apos;s Divorce Recovery
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-gray-600">
-                If you're a dad trying to figure out what comes after divorce,
+                If you&apos;re a dad trying to figure out what comes after divorce,
                 this book was created to help you think differently about your
                 next chapter.
               </p>
@@ -177,7 +159,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FREE RESOURCE / EMAIL CAPTURE */}
+      {/* FREE RESOURCE */}
       <section className="px-6 py-20">
 
         <div className="mx-auto max-w-3xl rounded-3xl bg-gray-950 p-8 text-center text-white md:p-12">
@@ -187,48 +169,12 @@ export default function Home() {
           </p>
 
           <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-            Get the 7-Day Divorce Recovery Guide
+            7-Day Divorce Recovery Guide Coming Soon
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-gray-300">
-            Get practical encouragement delivered to your inbox to help you
-            begin rebuilding your confidence, purpose, and relationship with
-            your children.
+            The free guide is not available yet. Check back for updates.
           </p>
-
-          {!submitted ? (
-            <form
-              onSubmit={handleSignup}
-              className="mx-auto mt-8 flex max-w-lg flex-col gap-3 sm:flex-row"
-            >
-
-              <label htmlFor="email" className="sr-only">
-                Email address
-              </label>
-
-              <input
-                id="email"
-                type="email"
-                required
-                placeholder="Enter your email address"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="flex-1 rounded-xl px-4 py-4 text-gray-900 outline-none"
-              />
-
-              <button
-                type="submit"
-                className="rounded-xl bg-white px-6 py-4 font-bold text-gray-950 hover:bg-gray-200"
-              >
-                Get the Guide
-              </button>
-
-            </form>
-          ) : (
-            <div className="mt-8 rounded-xl bg-white p-5 font-semibold text-gray-950">
-              You're on the list. Check your email for the guide.
-            </div>
-          )}
 
         </div>
       </section>
@@ -243,22 +189,22 @@ export default function Home() {
           </h2>
 
           <p className="mt-6 leading-8 text-gray-600">
-            Divorce can create a major transition in a man's life. Questions
+            Divorce can create a major transition in a man&apos;s life. Questions
             about fatherhood, identity, relationships, finances, confidence,
             and the future can all become overwhelming at the same time.
           </p>
 
           <p className="mt-5 leading-8 text-gray-600">
-            Daniel's Divorce Recovery focuses on the process of moving forward
-            and rebuilding your life after divorce. The goal isn't to pretend
-            the experience didn't happen. It's to begin creating the next
+            Daniel&apos;s Divorce Recovery focuses on the process of moving forward
+            and rebuilding your life after divorce. The goal isn&apos;t to pretend
+            the experience didn&apos;t happen. It&apos;s to begin creating the next
             chapter.
           </p>
 
           <p className="mt-5 leading-8 text-gray-600">
-            If you're searching for divorce recovery books for men, divorce
+            If you&apos;re searching for divorce recovery books for men, divorce
             recovery for dads, rebuilding after divorce, or ways to reconnect
-            with yourself after a marriage ends, Daniel's Divorce Recovery is
+            with yourself after a marriage ends, Daniel&apos;s Divorce Recovery is
             available on Amazon.
           </p>
 
@@ -269,7 +215,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="font-bold underline"
             >
-              View Daniel's Divorce Recovery on Amazon →
+              View Daniel&apos;s Divorce Recovery on Amazon →
             </a>
           </div>
 
@@ -301,7 +247,7 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="px-6 py-8 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Daniel's Divorce Recovery. All rights
+        © {new Date().getFullYear()} Daniel&apos;s Divorce Recovery. All rights
         reserved.
       </footer>
 
