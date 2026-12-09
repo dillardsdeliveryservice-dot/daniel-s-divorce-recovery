@@ -1,5 +1,5 @@
 const AMAZON_URL =
-  "https://www.amazon.com/dp/B0H269CSG5?ref_=cm_sw_r_ffobk_cp_ud_dp_3TQMVXS8WRIADV38INJY&bestFormat=true";
+  "https://www.amazon.com/dp/B0HMK5QZB7";
 
 export default function Home() {
   return (
